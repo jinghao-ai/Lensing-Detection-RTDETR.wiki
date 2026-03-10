@@ -6,7 +6,7 @@ To validate the model's generalization, I developed an automated "Search and Res
 
 The results demonstrate extreme robustness against cosmic background noise:
 
-· **Zero False Positives**: Confirmed by our 1.00 Confusion Matrix score.
+· **Zero False Positives**: Confirmed by my 1.00 Confusion Matrix score.
 
 · High confidence: 98% of detected lensing targets showed a confidence score > 0.96.
 
