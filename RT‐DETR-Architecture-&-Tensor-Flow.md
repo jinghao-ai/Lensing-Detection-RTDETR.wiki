@@ -23,4 +23,4 @@ Unlike traditional Convolutional Neural Networks(CNNs) that have a limited local
 
 · **Dynamic Weighting**: Focusing on the sparse pixels containing lensing signals while ignoring cosmic background noise.
 
-· **Zero False Positives**: This global reasoning is key to achieving our **1.00 Confusion Matrix score**. 
+· **Zero False Positives**: This global reasoning is key to achieving my **1.00 Confusion Matrix score**. 
