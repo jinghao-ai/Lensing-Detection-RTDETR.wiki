@@ -4,11 +4,12 @@ RT-DETR achieves real-time performance by utilizing a **Hybrid Encoder** to proc
 
 **2.Tensor Dimension Transformation**
 
-To process the astronomical images, the model performs the following high-dimensional transformations;
+To process the astronomical images, the model performs the following high-dimensional transformations:
 
-1.**Input Mapping**: An image tensor \mathbf{X} \in \mathbb{R}^{C \times H \times W} is projected and flattened into a sequence \mathbf{X}_{flat} \in \mathbb{R}^{L \times C} where L = H \times W.
+1. **Input Mapping**: An image tensor $\mathbf{X} \in \mathbb{R}^{C \times H \times W}$ is projected and flattened into a sequence $\mathbf{X}_{flat} \in \mathbb{R}^{L \times C}$ where $L = H \times W$.
 
-2.self-Attention:
+2. **Self-Attention Mechanism**:
+$$\text{Attention}(Q, K, V) = \text{Softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V$$
 
 **3.Significance for Lensing**
 
