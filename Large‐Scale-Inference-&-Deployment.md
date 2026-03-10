@@ -1,6 +1,6 @@
 **1.Automated Pipeline**
 
-To validate the model's generalization, we developed an automated "Search and Rescue" pipeline. This pipeline was developed to process 1001 unseen samples from deep-space surveys.
+To validate the model's generalization, I developed an automated "Search and Rescue" pipeline. This pipeline was developed to process 1001 unseen samples from deep-space surveys.
 
 **2. Quantitative Reliability**
 
