@@ -13,7 +13,7 @@ $$\text{Attention}(Q, K, V) = \text{Softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)
 
 **3.Significance for Lensing**
 
-In gravitational lensing, the "English Ring" can be large and peripheral. The global receptive field provided by the **self-Attention** mechanism allows the model to correlate distant pixels of the distorted arcs with the central lens galaxy, ensuring our **0.994 mAP** accuracy.
+In gravitational lensing, the "English Ring" can be large and peripheral. The global receptive field provided by the **self-Attention mechanism** allows the model to correlate distant pixels of the distorted arcs with the central lens galaxy, ensuring our **0.994 mAP** accuracy.
 
 **4.The role of self-Attention in Astrophysics**
 
