@@ -17,7 +17,7 @@ In gravitational lensing, the "English Ring" can be large and peripheral. The gl
 
 **4.The role of self-Attention in Astrophysics**
 
-Unlike traditional Convolutional Neural Networks(CNNs) that have a limited local receptive field, the **Self-Attention mechanism **in RT-DETR enables:
+Unlike traditional Convolutional Neural Networks(CNNs) that have a limited local receptive field, the **Self-Attention mechanism**in RT-DETR enables:
 
 · **Global Context**: Capturing long-range spatial dependencies between the lens galaxy and distant Einstein arcs.
 
