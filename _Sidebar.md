@@ -1,1 +1,1 @@
-"This Wiki provides an in-depth academic analysis of the RT-DETR model applied to Gravitational Lensing."
+**"This Wiki provides an in-depth academic analysis of the RT-DETR model applied to Gravitational Lensing."**
